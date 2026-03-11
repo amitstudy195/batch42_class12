@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- ex 1 -->
+     <button id="btn" onclick="disableBtn">Click Me</button>
+     <script>
+        function disableBtn(){
+            const button =document.getElementById("btn");
+            button.textContent="Disable";
+            button.disabled =true;
+        }
+     </script>
+
+     <!--  -->
+
+     <img src="https://plus.unsplash.com/premium_photo-1749751852484-c0959000525a?q=80&w=1168&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="" id="img" width="64" height="64">
+
+     <button onclick="changeImg">Change Image</button>
+
+     <script>
+        function changeImg(){
+            document.getElementById("img").src = "https://images.unsplash.com/photo-1770663629791-1fc3d14017dc?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        }
+     </script>
+        <!-- ------------ -->
+     <div id="container"></div>
+     <button  onclick="addImage">Add image</button>
+
+     <script>
+        function addImage(){
+           const img= document.createElement("img");
+           img.src="https://images.unsplash.com/photo-1770663629791-1fc3d14017dc?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+           img.width = "200"
+           img.height = "200"
+           document.getElementById("container").appendChild(img)
+        }
+     </script>
+
+     <!-- ------ -->
+      <style>
+    .headingStyle {
+        background-color:orchid;
+        color:white;
+        border-radius: 50%;
+    }
+</style>
+<div id = "heading"></div>
+<button onclick="addHeading()">Add H1</button>
+<script>
+    function addHeading() {
+        const h1 = document.createElement("h1");
+        h1.classList.add("headingStyle");
+        h1.textContent = "HELLO WORLD"
+        document.getElementById("heading").appendChild(h1)
+    }
+</script>
+</body>
+</html>

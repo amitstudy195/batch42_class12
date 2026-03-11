@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="hello">Hello</h1>
+
+    <p class="para">First</p>
+    <p class="para">second</p>
+    <p class="para">third</p>
+
+    <div>This is division section</div>
+
+    <button onclick="changeTitle()">Change me</button>
+
+    <script>
+        function changetitle(){
+            const heading = document.querySelector("#hello");
+            heading.innerText = "amit"
+
+            const paragraph = document.querySelector(".para");
+            paragraph.style.color="green";
+
+            const division = document.querySelector("div")
+            division.style.background = "yellow"
+        }
+
+        //  queryselector will select only first element, it will apply the styles or classes only to first element
+        // queryselectorAll will select all the elements, it will apply the styles or classes to all the elements
+ 
+
+    </script>
+</body>
+</html>

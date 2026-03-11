@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Event is an action that happens in the browser 
+     click event
+     dblclick event
+     mouseevent
+     keyevents
+    
+    -->
+     <!-- different ways of handling events in js -->
+
+     <!-- inline event handling -->
+      <button onclick="hello()">click me</button>
+      <script>
+        function hello(){
+            alert("hello")
+        }
+      </script>
+
+      <!-- event handler way -->
+       <button id="btn">click me</button>
+       <script>
+        const btn = document.getElementById("btn")
+        btn.onclick =function(){
+            alert("hello")
+        }
+       </script>
+
+       <!-- addEventListener -->
+        <button id="btn1">click me</button>
+
+        <script>
+            const btn1 = document.getElementById("btn1");
+            btn1.addEventListener("click",function(){
+                alert("helloooo")
+            })
+        </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+DOM -> document object model which we can use to manipulate, update, change, add, remove html elements,
+
+also using dom we can add the styles, remove the styles, add the classes, toggling many more things 
+
+document.getElementById
+document.getElementByClassName
+document.getElementbytagname
+document.querySelector
+document.querySelectorAll
+document.createElement

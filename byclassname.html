@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .card{
+            padding: 10px;
+            margin: 5px;
+            border: 2px solid salmon;
+        }
+        .active{
+            background-color: green;
+
+        }
+        .highlight{
+            background-color: rgb(234, 211, 6);
+        }
+    </style>
+</head>
+<body>
+    <p class="item card">Item 1</p>
+    <p class="item card">Item 2</p>
+    <p class="item card">Item 3</p>
+    <p class="item card">Item 4</p>
+
+    <button onclick="changeColor()">click me</button>
+
+    <script>
+        function changeColor(){
+            const item = document.getElementsByClassName("item");
+            for(let i=0; i<item.length; i++){
+                item[i].style.background = "orange"
+                // item[i].classList.add("active")
+                // item[i].classList.toggle("highlight")
+                // item[i].style.display = "none"
+
+            }
+        }
+    </script>
+</body>
+</html>
